@@ -1,6 +1,6 @@
 # Project 1 — Watch Loop
 
-**Loop Engineering · PIAIC**
+**Loop Engineering · Agent Factory by Panaversity**
 
 A simple in-session loop that watches a long-running task and reports the moment it finishes — without you staring at the terminal.
 
@@ -61,8 +61,8 @@ You cancel the loop cleanly
 
 ### Step 1 — Clone the repo
 ```powershell
-git clone https://github.com/YOUR_USERNAME/loop-engineering-project-1.git
-cd loop-engineering-project-1
+git clone https://github.com/YOUR_USERNAME/loop-engineering-piaic.git
+cd loop-engineering-piaic/project-1-watch-loop
 ```
 
 ### Step 2 — Start the long task (Terminal 1)
@@ -107,5 +107,5 @@ Project 2 introduces the **conditional loop** (`/goal`) — where the loop stops
 
 ## Course
 
-Built as part of the **Loop Engineering crash course** — PIAIC  
+Built as part of the **Loop Engineering crash course** — Agent Factory by Panaversity  
 Tool: [Claude Code](https://code.claude.com)

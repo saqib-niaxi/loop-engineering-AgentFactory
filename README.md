@@ -1,4 +1,4 @@
-# Loop Engineering — PIAIC
+# Loop Engineering — Agent Factory by Panaversity
 
 Building 8 loops, easy to hard, from the **Loop Engineering crash course**.
 
@@ -47,5 +47,5 @@ Built with **[Claude Code](https://code.claude.com)** — Anthropic's official c
 
 ## Course
 
-**Loop Engineering: A Crash Course** · PIAIC  
+**Loop Engineering: A Crash Course** · Agent Factory by Panaversity  
 *15 Concepts · From agentic coding to self-prompting systems*
