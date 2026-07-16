@@ -1,0 +1,10 @@
+# Generated output
+task-complete.txt
+
+# Claude Code internal files
+.claude/
+
+# System files
+*.stackdump
+Thumbs.db
+.DS_Store
